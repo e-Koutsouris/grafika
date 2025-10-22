@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>A-Frame Basic Scene</title>
+    <script src="https://aframe.io/releases/1.7.0/aframe.min.js"></script>
+  </head>
+  <body>
+    <a-scene stats>
+      <a-assets>
+        <img id="crateTexture" src="https://www.manytextures.com/thumbnail/1/512/green+grass.jpg" crossorigin="anonymous"/>
+        <img id="skyTexture" src="https://static.wikia.nocookie.net/zelda_gamepedia_en/images/a/af/BotW_Gerudo_Desert.png/revision/latest?cb=20170113142044" crossorigin="anonymous"/>
+      </a-assets>
+
+      <a-sky src="#skyTexture" rotation="0 0 0"></a-sky>
+
+      <!-- Camera
+      <a-entity camera position="0 1.6 3" ></a-entity>
+      --><!--
+	  <a-entity camera position="0 1.6 3" wasd-controls="acceleration: 100" look-controls></a-entity>
+-->
+
+	  <a-camera position="0 2 6" wasd-controls-enabled="true" ></a-camera>
+
+      
+      <!-- Lighting -->
+      <a-light type="ambient" color="#eb3492"></a-light>
+      <a-light type="directional" position="-1 4 2" intensity="3.0"></a-light>
+      
+      <!-- Ground -->
+	  <!--
+	  <a-plane rotation="-90 0 0" width="10" height="10" color="#7BC8A4"></a-plane>
+	  -->
+      <a-plane rotation="-90 0 0" width="10" height="10" src="#crateTexture"></a-plane>
+      
+      <!-- Shapes -->
+      <a-sphere position="-1 1 0" radius="0.5" color="#EF2D5E"></a-sphere>
+      <a-box position="1 5 0" depth="1" height="11" width="1" color="#4CC3D9"></a-box>
+      <a-cylinder rotation= "90.0 30 0" position="0 10 -2" radius="0.3" height="1.5" color="#FFC65D"></a-cylinder>
+      <a-cylinder rotation= "90 330 0" position="0 10 -2" radius="0.1" height="1.5" color="#FFC65D"></a-cylinder>
+      <a-text value="Hello VR!" position="0 2 -3" color="#333"></a-text>
+      <a-box position="2 5 -1" height="11" width="1" scale="2 1 1" src="#crateTexture"></a-box>
+	  <!--
+	  <a-scene stats></a-scene>
+	  -->
+   </a-scene>
+  </body>
+</html>
